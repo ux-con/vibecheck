@@ -11,9 +11,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 </head>
 <body id="top">
 <a class="skip" href="#content">Skip to content</a>
@@ -36,7 +36,7 @@
 <section class="band ink" aria-labelledby="pitch">
   <figure class="demo">
     <canvas id="aura-demo" role="img" aria-label="Vibe Check's aura: soft colored light drifting behind a pane of frosted glass that names a mood. The light gathers where your pointer is, and a click or tap changes it to another mood's colors."></canvas>
-    <figcaption>Try it: move across the glass, then click or tap for another mood. <button type="button" class="hold" data-aura-hold hidden>Pause</button></figcaption>
+    <figcaption>Try it: move across the glass, then click or tap for another <span class="nobr">mood. <button type="button" class="hold" data-aura-hold hidden>Pause</button></span></figcaption>
   </figure>
   <div class="split">
     <h2 id="pitch">Feelings, at a<br>convenient time.</h2>
@@ -82,12 +82,12 @@
 <section class="band" aria-labelledby="get">
   <h2 class="section-title" id="get">Get Vibe Check</h2>
   <dl class="ledger">
-    <div><dt>Mac App Store</dt><dd class="status">Coming soon</dd><dd class="what">In this edition, Spotify playlists open in the Spotify app instead of playing directly, and Vibe Check can't run a shortcut when a Focus starts or ends.</dd></div>
+    <div><dt>Mac App Store</dt><dd class="status"><span class="nobr">$4.99</span></dd><dd class="what">Coming soon. In this edition, Spotify playlists open in the Spotify app instead of playing directly, and Vibe Check can't run a shortcut when a Focus starts or ends.</dd></div>
     <div><dt>Setapp</dt><dd class="status">Coming soon</dd><dd class="what">Included with a Setapp membership.</dd></div>
     <div><dt><a href="https://burrow.meaningless.app/">Burrow</a></dt><dd class="status">Coming soon</dd><dd class="what">Our app hub, with every Meaningless Software app in one place.</dd></div>
-    <div><dt>Direct from Meaningless Software</dt><dd class="status">Coming soon</dd><dd class="what">Bought directly from us.</dd></div>
+    <div><dt>Direct from Meaningless Software</dt><dd class="status"><span class="nobr">$4.99</span></dd><dd class="what">Bought directly from us. Checkout is coming soon.</dd></div>
   </dl>
-  <p class="note">Needs macOS 26 or later, on Apple silicon or Intel. Spotify or Apple Music, a Philips Hue bridge and the Calendar app are all optional.</p>
+  <p class="note">Needs <span class="nobr">macOS 26</span> or later, on Apple silicon or Intel. Spotify or Apple Music, a Philips Hue bridge and the Calendar app are all optional.</p>
 </section>
 </main>
 <footer class="site">
@@ -96,5 +96,6 @@
   <p class="links"><a href="https://meaningless.app/">Meaningless Software</a> <a href="https://burrow.meaningless.app/">Burrow</a> <a href="#top">Back to top</a></p>
 </footer>
 <script src="demo.js" defer></script>
+<script src="no-orphans.js" defer></script>
 </body>
 </html>
