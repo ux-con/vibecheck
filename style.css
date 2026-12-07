@@ -39,15 +39,16 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
 
 /* The poster: the family's mark, a large gap, then the name.
    The mark is the hollow square of meaningless.industries ("Empty with possibility."). The parent's
-   square stays empty; here it is Vibe Check's frame, holding the icon's artwork edge to edge, with
-   no rounded tile and no padding. The same square is the browser-tab icon (favicon.svg). */
+   square stays empty; here it is Vibe Check's frame, holding the app's own artwork (the smile) on a
+   transparent ground, with no rounded tile: its longer side is 400 of 512, centered, the same padding
+   as Mesh's (img/icon-mark.svg). The same square is the browser-tab icon (favicon.svg). */
 .poster { padding: 0 var(--margin) clamp(3rem, 7vw, 6rem); }
 .mark {
   display: grid; place-items: center;
   width: clamp(5rem, 16vw, 14rem); aspect-ratio: 1; border: clamp(.65rem, 1.7vw, 1.5rem) solid;
   margin: clamp(2rem, 5vw, 4rem) 0 clamp(3rem, 10vw, 10rem) auto;
 }
-.mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mark img, .sq img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .poster .lede { margin: clamp(1.25rem, 3vw, 2rem) 0 0; }
 
 h1, h2 { margin: 0; font-family: var(--display); font-weight: 400; letter-spacing: -.075em; }
