@@ -1,29 +1,123 @@
-:root { color-scheme: dark; --bg: #0c0d10; --card: #16181d; --text: #eceef2; --dim: #9aa0ab; --accent: #f472b6; --line: #262a31; }
+/* vibecheck.meaningless.app: "Simply Bold", the Meaningless Industries style (2026-12-06). Tokens and
+   patterns are copied from meaningless.industries' style.css, so the family reads as one.
+   Warm paper and near-black ink, reversed for a deliberate change of section. Archivo Black for
+   large statements, Archivo for everything else. Left-aligned on one common margin; one dominant
+   element per section; the headline carries the joke, while navigation, purchase, privacy,
+   support and legal copy stay plain.
+   Vibe Check's one accent of its own is its pink, used only as a band ground under ink text
+   (6.8:1). Pink text on paper is 2.4:1, so pink is never a text color. */
+:root {
+  color-scheme: light;
+  --paper: #f5f3eb;
+  --ink: #161614;
+  --accent: #f472b6;
+  --margin: clamp(1.25rem, 5vw, 6rem);
+  --display: "Archivo Black", "Arial Black", Arial, sans-serif;
+  --body: "Archivo", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --measure: 62ch;
+}
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
-header { margin-bottom: 32px; }
-.mark { display: block; }
-.mark img { display: block; width: 192px; height: auto; margin-left: -6px; }
-.maker { font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.24em; color: var(--dim); margin-top: 8px; }
-.sub { color: var(--dim); margin-top: 2px; }
-nav { margin-top: 16px; display: flex; gap: 18px; flex-wrap: wrap; }
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
-h1 { font-size: 28px; margin: 0 0 6px; }
-h2 { font-size: 20px; margin: 34px 0 8px; }
-p, li { color: var(--text); }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; margin: 18px 0; }
-.dim { color: var(--dim); font-size: 15px; }
-ul { padding-left: 22px; }
-footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
-/* Vibe Check: screenshots sit on their own dark ground. The site is dark only (2026-12-06). */
-.shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 22px 0; }
-.shots figure { margin: 0; background: #0c0d10; border: 1px solid var(--line); border-radius: 16px; padding: 10px; display: flex; flex-direction: column; align-items: center; }
-.shots figure.wide { grid-column: 1 / -1; }
-.shots img { display: block; width: 100%; height: auto; }
-.shots figure.tall img { width: auto; max-width: 100%; max-height: 420px; }
-.shots figcaption { color: #9aa0ab; font-size: 14px; margin-top: 6px; text-align: center; }
-.soon { color: var(--dim); }
-.draft { border-color: var(--accent); }
-@media (max-width: 560px) { .shots { grid-template-columns: 1fr; } }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.55 var(--body); }
+a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+::selection { background: var(--accent); color: var(--ink); }
+.skip { position: absolute; left: -999px; top: .75rem; z-index: 1; background: var(--ink); color: var(--paper); padding: .5rem .75rem; }
+.skip:focus { left: var(--margin); }
+
+/* Header: compact uppercase wordmark opposite plain navigation, one rule beneath. */
+header.site {
+  display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between;
+  margin: 0 var(--margin); padding-block: 1.5rem; border-bottom: 1px solid;
+}
+.wordmark { font-weight: 800; text-transform: uppercase; line-height: .97; letter-spacing: -.025em; text-decoration: none; font-size: 1.05rem; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; }
+nav a { font-weight: 600; text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
+
+/* The poster: the app icon stands where the company's mark stands, then a large gap, then the name. */
+.poster { padding: 0 var(--margin) clamp(3rem, 7vw, 6rem); }
+.app-icon {
+  display: block; width: clamp(5rem, 16vw, 14rem); height: auto; aspect-ratio: 1;
+  margin: clamp(2rem, 5vw, 4rem) 0 clamp(3rem, 10vw, 10rem) auto;
+}
+.poster .lede { margin: clamp(1.25rem, 3vw, 2rem) 0 0; }
+
+h1, h2 { margin: 0; font-family: var(--display); font-weight: 400; letter-spacing: -.075em; }
+h1 { font-size: clamp(2.6rem, 9.2vw, 11rem); line-height: .92; }
+.band h1 { font-size: clamp(2.6rem, 8vw, 8rem); margin-bottom: clamp(1.5rem, 4vw, 3rem); }
+h2 { font-size: clamp(2.4rem, 6vw, 6.5rem); line-height: .97; }
+h2.section-title { font-size: clamp(1.6rem, 3.2vw, 2.6rem); letter-spacing: -.045em; line-height: 1; margin: clamp(2.25rem, 5vw, 3.5rem) 0 1rem; }
+.band > h2.section-title:first-child { margin-top: 0; }
+
+/* Bands: paper by default, ink to reverse, pink once for Vibe Check's own moment. */
+.band { padding: clamp(3rem, 8vw, 7rem) var(--margin); }
+.band.ink { background: var(--ink); color: var(--paper); }
+.band.accent { background: var(--accent); color: var(--ink); }
+.band:not(.ink):not(.accent) + .band:not(.ink):not(.accent) { border-top: 1px solid; margin: 0 var(--margin); padding-left: 0; padding-right: 0; }
+.band.accent h2 { margin-bottom: clamp(1.5rem, 4vw, 2.5rem); }
+p { margin: 0 0 1rem; max-width: var(--measure); }
+.lede { font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.45; max-width: 36ch; }
+.statement { font-size: clamp(1.2rem, 2.2vw, 1.65rem); line-height: 1.4; font-weight: 600; max-width: 40ch; letter-spacing: -.01em; }
+.note { font-size: .95rem; opacity: .75; }
+/* Faded ink on pink drops under 4.5:1, so notes there stay full strength. */
+.band.accent .note { opacity: 1; }
+.split { display: grid; gap: 2rem; align-items: end; }
+.split .lede, .split p:last-child { margin-bottom: 0; }
+@media (min-width: 48rem) { .split { grid-template-columns: 1.35fr 1fr; } }
+
+/* A plain text link that reads as the section's one action. */
+.go { font-weight: 800; text-decoration: none; border-bottom: 2px solid; padding-bottom: 2px; }
+.go:hover { border-bottom-width: 4px; }
+
+/* Status: the mark again, small. Filled when available, open when not. */
+.status { font-size: .9rem; font-weight: 600; letter-spacing: .01em; white-space: nowrap; }
+.status::before { content: ""; display: inline-block; width: .7em; height: .7em; border: 2px solid currentColor; margin-right: .5em; vertical-align: -.05em; }
+.status.on::before { background: currentColor; }
+
+/* Where to get it: one row per edition. */
+.ledger { margin: 0; border-top: 1px solid; }
+.ledger > div { display: grid; grid-template-columns: 1fr auto; gap: .25rem 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid; }
+.ledger dt { font-weight: 800; font-size: clamp(1.25rem, 2.4vw, 1.75rem); letter-spacing: -.03em; line-height: 1.15; }
+.ledger dd { margin: 0; }
+.ledger .what { grid-column: 1 / -1; max-width: var(--measure); }
+.ledger + .note { margin-top: 1.5rem; }
+
+/* What it does: name, then a plain line. */
+.principles { margin: 0; display: grid; gap: 0 3rem; }
+@media (min-width: 48rem) { .principles { grid-template-columns: 1fr 1fr; } }
+.principles > div { padding: 1.25rem 0; border-top: 1px solid; }
+.principles dt { font-weight: 800; font-size: clamp(1.2rem, 2.2vw, 1.6rem); letter-spacing: -.03em; line-height: 1.15; margin-bottom: .4rem; }
+.principles dd { margin: 0; max-width: 44ch; }
+
+/* Screenshots are the app's own dark glass: on paper each sits on a small ink plate. */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { font-size: .95rem; margin-top: .75rem; max-width: 48ch; }
+.plate { background: var(--ink); padding: clamp(.75rem, 2.5vw, 2rem); }
+.hero-shot { max-width: 52rem; }
+.wide-shot { max-width: 60rem; }
+.band > h2.section-title + .shot { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+/* Two across at most: the app's glass carries wide glow margins, so four across reads too small. */
+.shots { display: grid; gap: clamp(1.75rem, 3vw, 2.5rem); max-width: 60rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); }
+.shots img { aspect-ratio: 1; object-fit: contain; }
+@media (min-width: 36rem) { .shots { grid-template-columns: 1fr 1fr; } }
+
+/* Long-form pages: support, privacy, terms. */
+.band ul, .band ol { max-width: var(--measure); margin: 0 0 1rem; padding-left: 1.25em; }
+.band li { margin: 0 0 .45rem; }
+.band li::marker { font-weight: 800; }
+code { font-family: var(--mono); font-size: .88em; overflow-wrap: anywhere; }
+.notice { max-width: var(--measure); border: 2px solid; padding: 1.1rem 1.25rem; margin: 0 0 1rem; }
+.notice p:last-child { margin-bottom: 0; }
+
+/* Something still to be decided: visible, never hidden. */
+.todo { border: 1px dashed; padding: 0 .35em; }
+
+footer.site { margin: 0 var(--margin); padding: 1.5rem 0 2.5rem; border-top: 1px solid; font-size: .95rem; }
+footer.site p { margin: 0 0 .6rem; }
+footer.site .links a { display: inline-block; margin-right: 1.25rem; font-weight: 600; }
+.band.ink + footer.site, .band.accent + footer.site { border-top: 0; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }

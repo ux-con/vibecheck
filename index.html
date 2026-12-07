@@ -5,65 +5,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vibe Check: Self-Care for Your Mac</title>
 <meta name="description" content="Vibe Check is a gentle menu bar companion for your Mac: a quick check-in when you come back to your desk, music that fits your mood, water and meal reminders, and small side quests.">
+<link rel="canonical" href="https://vibecheck.meaningless.app/">
+<meta name="theme-color" content="#f5f3eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="img/icon-64.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 </head>
-<body>
-<main>
-<header>
-  <div class="mark"><img src="img/wordmark-dark.png" alt="Vibe Check" width="192" height="53"></div>
-  <div class="maker">MEANINGLESS SOFTWARE</div>
-  <div class="sub">Self-care for your Mac, from the menu bar</div>
-  <nav><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a class="wordmark" href="https://meaningless.app/">Meaningless<br>Software</a>
+  <nav aria-label="Main">
+    <a href="./" aria-current="page">Vibe Check</a>
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy</a>
+    <a href="terms/">Terms</a>
+  </nav>
 </header>
+<main id="content">
+<section class="poster" aria-labelledby="name">
+  <img class="app-icon" src="img/icon.webp" alt="Vibe Check app icon" width="224" height="224">
+  <h1 id="name">Vibe Check</h1>
+  <p class="lede">Self-care for your Mac, from the menu bar.</p>
+</section>
 
-<p>Vibe Check lives in your menu bar and looks after you while you work. When you come back to your desk, it asks how you're doing, puts on music that fits, reminds you to drink some water, and offers a small side quest. In between, it keeps an eye on your day and stays out of the way.</p>
+<section class="band ink split" aria-labelledby="pitch">
+  <h2 id="pitch">Feelings, at a<br>convenient time.</h2>
+  <p class="lede">Vibe Check lives in your menu bar and looks after you while you work. When you come back to your desk, it asks how you're doing, puts on music that fits, reminds you to drink some water and offers a small side quest. Then it stays out of the way.</p>
+</section>
 
-<div class="shots">
-  <figure><img src="img/checkin.webp" alt="A check-in asking how you feel, with twelve moods to pick from" width="760" height="720" loading="lazy"><figcaption>A check-in, in a few seconds</figcaption></figure>
-  <figure><img src="img/music.webp" alt="Music that fits the mood, with Keep, Another and Skip" width="760" height="720" loading="lazy"><figcaption>Music that fits your mood</figcaption></figure>
-  <figure><img src="img/spirit.webp" alt="Picking a spirit animal for the day" width="760" height="720" loading="lazy"><figcaption>A spirit animal for the day</figcaption></figure>
-  <figure><img src="img/quest.webp" alt="A side quest: making tea, with a steep timer" width="760" height="720" loading="lazy"><figcaption>Small side quests, like tea</figcaption></figure>
-  <figure class="wide"><img src="img/settings.webp" alt="Settings, with your vibe, the player and today at the top" width="900" height="820" loading="lazy"><figcaption>Settings: your vibe, the player and your day at a glance</figcaption></figure>
-  <figure class="wide tall"><img src="img/menubar.webp" alt="The menu bar window: mood, water, meals, tea timer, next meeting and what's playing" width="378" height="462" loading="lazy"><figcaption>Everything else, one click away in the menu bar</figcaption></figure>
-</div>
+<section class="band" aria-label="A check-in">
+  <figure class="shot hero-shot">
+    <div class="plate"><img src="img/checkin.webp" alt="A check-in asking how you feel, with twelve moods to pick from" width="760" height="720"></div>
+    <figcaption>A check-in when you come back from a break. Pick one of twelve moods, and it's done.</figcaption>
+  </figure>
+</section>
 
-<h2>What it does</h2>
-<ul>
-  <li><strong>Check-ins</strong> when you come back from a break: twelve moods, a quick note of water and meals, and it's done</li>
-  <li><strong>Music for your mood</strong> in Spotify, Apple Music or from YouTube links, with worlds like video game soundtracks or the 80s</li>
-  <li><strong>Side quests</strong>: tea with a steep timer, slow breathing, a stretch, three good things</li>
-  <li><strong>Gentle nudges</strong> to stand up, eat and take a breath, plus a heads-up before meetings with a Join button</li>
-  <li><strong>Water, coffee and tea</strong> counted in a click; coffee and tea can add to your water goal</li>
-  <li><strong>Brain dump</strong> from anywhere with a keyboard shortcut, and your notes in one place</li>
-  <li><strong>Your week in vibes</strong>: how the week felt, at a glance</li>
-  <li><strong>Room lights that follow your vibe</strong>, if you have Philips Hue</li>
-  <li><strong>Quiet on calls</strong>: it never interrupts a meeting, and it follows your Focus</li>
-</ul>
+<section class="band" aria-labelledby="does">
+  <h2 class="section-title" id="does">What it does</h2>
+  <dl class="principles">
+    <div><dt>Check-ins</dt><dd>When you come back from a break: twelve moods, a quick note of water and meals, and it's done.</dd></div>
+    <div><dt>Music for your mood</dt><dd>In Spotify, Apple Music or from YouTube links, with worlds like video game soundtracks or the 80s.</dd></div>
+    <div><dt>Side quests</dt><dd>Tea with a steep timer, slow breathing, a stretch, three good things.</dd></div>
+    <div><dt>Gentle nudges</dt><dd>To stand up, eat and take a breath, plus a heads-up before meetings with a Join button.</dd></div>
+    <div><dt>Water, coffee and tea</dt><dd>Counted in a click. Coffee and tea can count toward your water goal.</dd></div>
+    <div><dt>Brain dump</dt><dd>From anywhere with a keyboard shortcut, with your notes in one place.</dd></div>
+    <div><dt>Your week in vibes</dt><dd>How the week felt, at a glance. Once there are a week or two of check-ins, it points out what tends to go with your good days.</dd></div>
+    <div><dt>Lights that follow your vibe</dt><dd>If you have Philips Hue, your room's lights take on the color of your mood.</dd></div>
+    <div><dt>Quiet on calls</dt><dd>It never interrupts a meeting, and it follows your Focus.</dd></div>
+  </dl>
+</section>
 
-<p class="dim">Your journal stays on your Mac. No accounts, no analytics, no ads. <a href="privacy/">Privacy details</a>.</p>
+<section class="band ink" aria-labelledby="look">
+  <h2 class="section-title" id="look">A closer look</h2>
+  <figure class="shot wide-shot">
+    <img src="img/settings.webp" alt="Settings, with your vibe, the player and today at the top" width="900" height="820" loading="lazy">
+    <figcaption>Settings: your vibe, the player and your day at a glance.</figcaption>
+  </figure>
+  <div class="shots">
+    <figure class="shot"><img src="img/music.webp" alt="Music that fits the mood, with Keep, Another and Skip" width="760" height="720" loading="lazy"><figcaption>Music that fits your mood</figcaption></figure>
+    <figure class="shot"><img src="img/spirit.webp" alt="Picking a spirit animal for the day" width="760" height="720" loading="lazy"><figcaption>A spirit animal for the day</figcaption></figure>
+    <figure class="shot"><img src="img/quest.webp" alt="A side quest: making tea, with a steep timer" width="760" height="720" loading="lazy"><figcaption>Small side quests, like tea</figcaption></figure>
+    <figure class="shot"><img src="img/menubar.webp" alt="The menu bar window: mood, water, meals, tea timer, next meeting and what's playing" width="378" height="462" loading="lazy"><figcaption>Everything else, one click away in the menu bar</figcaption></figure>
+  </div>
+</section>
 
-<h2>Requirements</h2>
-<ul>
-  <li>macOS 26 or later, on Apple silicon or Intel</li>
-  <li>Optional: Spotify or Apple Music, a Philips Hue bridge, and a calendar in the Calendar app</li>
-</ul>
+<section class="band accent" aria-labelledby="private">
+  <h2 id="private">Your journal stays<br>on your Mac.</h2>
+  <p class="lede">No accounts, no analytics, no ads. Two optional features go online, and each sends only what it needs.</p>
+  <p><a class="go" href="privacy/">Read the privacy policy</a></p>
+</section>
 
-<h2>Get Vibe Check</h2>
-<div class="card">
-  <ul>
-    <li>Mac App Store: <span class="soon">coming soon</span></li>
-    <li>Setapp: <span class="soon">coming soon</span></li>
-    <li><a href="https://burrow.meaningless.app/">Burrow</a>, with every Meaningless Software app: <span class="soon">coming soon</span></li>
-    <li>Direct from Meaningless Software: <span class="soon">coming soon</span></li>
-  </ul>
-</div>
-
-<footer>
-  Vibe Check is a self-care companion, not medical or mental health care. Vibe Check is an independent app. It is not affiliated with, endorsed by or sponsored by Spotify, Google (YouTube), Signify (Philips Hue) or Apple. Their product names are trademarks of their respective owners, used here only to say what the app works with.<br>
-  &copy; 2026 Meaningless Industries, LLC. Vibe Check is made by Meaningless Software, a division of Meaningless Industries, LLC.
-</footer>
+<section class="band" aria-labelledby="get">
+  <h2 class="section-title" id="get">Get Vibe Check</h2>
+  <dl class="ledger">
+    <div><dt>Mac App Store</dt><dd class="status">Coming soon</dd><dd class="what">In this edition, Spotify playlists open in the Spotify app instead of playing directly, and Vibe Check can't run a shortcut when a Focus starts or ends.</dd></div>
+    <div><dt>Setapp</dt><dd class="status">Coming soon</dd><dd class="what">Included with a Setapp membership.</dd></div>
+    <div><dt><a href="https://burrow.meaningless.app/">Burrow</a></dt><dd class="status">Coming soon</dd><dd class="what">Our app hub, with every Meaningless Software app in one place.</dd></div>
+    <div><dt>Direct from Meaningless Software</dt><dd class="status">Coming soon</dd><dd class="what">Bought directly from us.</dd></div>
+  </dl>
+  <p class="note">Needs macOS 26 or later, on Apple silicon or Intel. Spotify or Apple Music, a Philips Hue bridge and the Calendar app are all optional.</p>
+</section>
 </main>
+<footer class="site">
+  <p class="note">Vibe Check is a self-care companion, not medical or mental health care. It is an independent app, not affiliated with, endorsed by or sponsored by Spotify, Google (YouTube), Signify (Philips Hue) or Apple. Their product names are trademarks of their respective owners, used here only to say what the app works with.</p>
+  <p>© 2026 Meaningless Industries, LLC. Vibe Check is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
+  <p class="links"><a href="https://meaningless.app/">Meaningless Software</a> <a href="https://burrow.meaningless.app/">Burrow</a> <a href="#top">Back to top</a></p>
+</footer>
 </body>
 </html>
