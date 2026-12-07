@@ -11,8 +11,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" href="img/icon-64.png">
-<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body id="top">
 <a class="skip" href="#content">Skip to content</a>
@@ -27,21 +28,20 @@
 </header>
 <main id="content">
 <section class="poster" aria-labelledby="name">
-  <img class="app-icon" src="img/icon.webp" alt="Vibe Check app icon" width="224" height="224">
+  <div class="mark" aria-hidden="true"><img src="img/icon-frame.webp" alt="" width="512" height="512"></div>
   <h1 id="name">Vibe Check</h1>
   <p class="lede">Self-care for your Mac, from the menu bar.</p>
 </section>
 
-<section class="band ink split" aria-labelledby="pitch">
-  <h2 id="pitch">Feelings, at a<br>convenient time.</h2>
-  <p class="lede">Vibe Check lives in your menu bar and looks after you while you work. When you come back to your desk, it asks how you're doing, puts on music that fits, reminds you to drink some water and offers a small side quest. Then it stays out of the way.</p>
-</section>
-
-<section class="band" aria-label="A check-in">
-  <figure class="shot hero-shot">
-    <div class="plate"><img src="img/checkin.webp" alt="A check-in asking how you feel, with twelve moods to pick from" width="760" height="720"></div>
-    <figcaption>A check-in when you come back from a break. Pick one of twelve moods, and it's done.</figcaption>
+<section class="band ink" aria-labelledby="pitch">
+  <figure class="demo">
+    <canvas id="aura-demo" role="img" aria-label="Vibe Check's aura: soft colored light drifting behind a pane of frosted glass that names a mood. The light gathers where your pointer is, and a click or tap changes it to another mood's colors."></canvas>
+    <figcaption>Try it: move across the glass, then click or tap for another mood. <button type="button" class="hold" data-aura-hold hidden>Pause</button></figcaption>
   </figure>
+  <div class="split">
+    <h2 id="pitch">Feelings, at a<br>convenient time.</h2>
+    <p class="lede">Vibe Check lives in your menu bar and looks after you while you work. When you come back to your desk, it asks how you're doing, puts on music that fits, reminds you to drink some water and offers a small side quest. Then it stays out of the way.</p>
+  </div>
 </section>
 
 <section class="band" aria-labelledby="does">
@@ -95,5 +95,6 @@
   <p>© 2026 Meaningless Industries, LLC. Vibe Check is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
   <p class="links"><a href="https://meaningless.app/">Meaningless Software</a> <a href="https://burrow.meaningless.app/">Burrow</a> <a href="#top">Back to top</a></p>
 </footer>
+<script src="demo.js" defer></script>
 </body>
 </html>
