@@ -4,99 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vibe Check Support</title>
-<meta name="description" content="Help with Vibe Check: check-ins, music, meetings, Hue lights, your data, and how to get in touch.">
-<link rel="canonical" href="https://vibecheck.meaningless.software/support/">
-<meta name="theme-color" content="#f5f3eb">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap">
-<link rel="stylesheet" href="../style.css">
-<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
-<link rel="icon" href="../favicon-32.png?v=2" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://meaningless.software/support/vibecheck/">
+<meta http-equiv="refresh" content="0; url=https://meaningless.software/support/vibecheck/">
+<script>location.replace("https://meaningless.software/support/vibecheck/" + location.hash)</script>
 </head>
-<body id="top">
-<a class="skip" href="#content">Skip to content</a>
-<header class="site">
-  <a class="wordmark" href="https://meaningless.software/">Meaningless<br>Software</a>
-  <nav aria-label="Main">
-    <a href="../">Vibe Check</a>
-    <a href="../support/" aria-current="page">Support</a>
-    <a href="../privacy/">Privacy</a>
-    <a href="../terms/">Terms</a>
-  </nav>
-</header>
-<main id="content">
-<section class="band">
-  <h1>Support</h1>
-  <p class="lede">For a question, a problem or a request, write to <a href="mailto:vibecheck@meaningless.app">vibecheck@meaningless.app</a>.</p>
-  <p class="note">Say which edition you have (Mac App Store, Setapp, Nowhere or direct) and your version of macOS.</p>
-</section>
-
-<section class="band">
-  <h2 class="section-title">When does it check in?</h2>
-  <ul>
-    <li>When you come back to your Mac after a break, and once at the start of your day. It waits longer between check-ins on a heavy day, and backs off if you keep saying "Not now".</li>
-    <li>It never interrupts a call. A check-in that would land mid-call waits until you're done.</li>
-    <li>To pause check-ins until tomorrow, turn off the switch at the top of the menu bar window or in the Settings footer.</li>
-  </ul>
-
-  <h2 class="section-title">The music doesn't play</h2>
-  <ul>
-    <li>Make sure Spotify or Music is installed, and choose it under Settings &gt; Music &gt; Playback.</li>
-    <li>Allow Vibe Check to control it: System Settings &gt; Privacy &amp; Security &gt; Automation, then turn on Spotify or Music under Vibe Check.</li>
-    <li>In the Mac App Store edition, Spotify playlists open in the Spotify app instead of playing directly.</li>
-    <li>YouTube links open in your browser, or in Slidepad if you choose it.</li>
-  </ul>
-
-  <h2 class="section-title">It doesn't know about my meetings</h2>
-  <ul>
-    <li>Allow calendar access: System Settings &gt; Privacy &amp; Security &gt; Calendars.</li>
-    <li>Vibe Check reads the calendars in Apple's Calendar app. Add your work or Google account there (System Settings &gt; Internet Accounts) if it isn't already.</li>
-  </ul>
-
-  <h2 class="section-title">My Hue lights don't change</h2>
-  <ul>
-    <li>Your Mac and the Hue bridge need to be on the same network.</li>
-    <li>Allow Local Network for Vibe Check: System Settings &gt; Privacy &amp; Security &gt; Local Network.</li>
-    <li>When pairing, press the button on top of the bridge when Vibe Check asks.</li>
-  </ul>
-
-  <h2 class="section-title">No sunset time</h2>
-  <p>The sunset needs your rough location: press "Use my location" in Settings &gt; General, and allow Location Services for Vibe Check in System Settings &gt; Privacy &amp; Security &gt; Location Services.</p>
-
-  <h2 class="section-title">I can't see the menu bar icon</h2>
-  <ul>
-    <li>A full menu bar can hide icons behind the notch, and menu bar managers can hide new ones. Check your menu bar manager's hidden section.</li>
-    <li>If you use <a href="https://nowhere.meaningless.software/">Nowhere</a>, it can show or hide each app's menu bar icon.</li>
-  </ul>
-
-  <h2 class="section-title">Starting over</h2>
-  <p>Each part of Settings has a Reset button in the footer that puts that part back to how it started. It never touches your journal. Undo steps back through your recent changes.</p>
-
-  <h2 class="section-title" id="your-data">Your data: export or delete it</h2>
-  <ul>
-    <li>Your journal is one file, <code>journal.json</code>. Every edition keeps it in the same place: open <code>~/Library/Group Containers/</code>, then the folder whose name ends in <code>com.meaningless.vibecheck</code>, then <code>Vibe Check</code>. Your settings are in the same folder, under <code>Library/Preferences</code>.</li>
-    <li>To keep a copy, copy the journal somewhere safe. It's plain JSON, readable by any text editor.</li>
-    <li>To delete your history, quit Vibe Check and delete the file.</li>
-  </ul>
-
-  <h2 class="section-title">Uninstalling</h2>
-  <ol>
-    <li>Quit Vibe Check from its menu bar window.</li>
-    <li>Drag Vibe Check from Applications to the Trash. If you installed it with Nowhere or Setapp, uninstall it there instead.</li>
-    <li>To remove your data too, delete the folder whose name ends in <code>com.meaningless.vibecheck</code> in <code>~/Library/Group Containers/</code> (your journal and settings), and in Keychain Access any "Vibe Check" item (the Hue pairing) and any item whose name starts with <code>com.meaningless.vibecheck</code> (your license and the demo's hour). The Mac App Store edition also has a folder of its own in <code>~/Library/Containers/</code>.</li>
-  </ol>
-
-  <h2 class="section-title">A note on wellbeing</h2>
-  <p>Vibe Check is a self-care companion, not medical or mental health care. If you're struggling, please reach out to someone you trust or a professional. In an emergency, contact your local emergency number.</p>
-</section>
-</main>
-<footer class="site">
-  <p>© 2026 Meaningless Industries, LLC. Vibe Check is made by Meaningless Software, a division of Meaningless Industries, LLC.</p>
-  <p class="links"><a href="https://meaningless.software/">Meaningless Software</a> <a href="https://nowhere.meaningless.software/">Nowhere</a> <a href="#top">Back to top</a></p>
-</footer>
-<script src="../nobody.js" defer></script>
-<script src="../no-orphans.js" defer></script>
+<body>
+<p>Vibe Check's support page now lives at <a href="https://meaningless.software/support/vibecheck/">https://meaningless.software/support/vibecheck/</a>.</p>
 </body>
 </html>
