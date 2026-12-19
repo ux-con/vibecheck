@@ -35,7 +35,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Header: compact uppercase wordmark opposite plain navigation, one rule beneath. */
 header.site {
   display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between;
-  /* Sticky (Connor, 2026-12-06): the header stays at the top while the page scrolls under it, on
+  /* Sticky (2026-12-06): the header stays at the top while the page scrolls under it, on
      every page of every site. Full width so nothing shows beside it, paper even over ink bands;
      the 1px rule keeps to the margin. */
   position: sticky; top: 0; z-index: 20;
@@ -152,7 +152,7 @@ footer.site .links a { display: inline-block; margin-right: 1.25rem; font-weight
 main:has(> .band.ink:last-child) + footer.site, main:has(> .band.accent:last-child) + footer.site { border-top: 0; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
 
-/* No orphans (Connor, 2026-12-06): a word never sits alone on the last line of a paragraph, list
+/* No orphans (2026-12-06): a word never sits alone on the last line of a paragraph, list
    item, caption, cell or heading. text-wrap: pretty for running text, balance for headings;
    no-orphans.js binds the last two words in every browser; pretty alone still leaves some. */
 p, li, dd, dt, figcaption, blockquote, td, th, label, .lede, .statement, .note, .tagline, .motto { text-wrap: pretty; }
