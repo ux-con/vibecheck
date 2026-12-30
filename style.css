@@ -114,7 +114,7 @@ p { margin: 0 0 1rem; max-width: var(--measure); }
    Its edges fade into the ink, so the light sits on the band, not in a box. */
 .demo { margin: 0 0 clamp(2rem, 5vw, 4rem); }
 .demo canvas {
-  display: block; width: 100%; height: clamp(16rem, 38vw, 30rem); cursor: pointer; touch-action: pan-y;
+  display: block; width: 100%; height: clamp(16rem, 38vw, 30rem); cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none;
   -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
   mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
 }
@@ -163,3 +163,6 @@ h1, h2, h3, h4, .closing { text-wrap: balance; }
 code { white-space: nowrap; }
 /* Two-word names in a ledger never break around a status on a phone: the status drops below. */
 @media (max-width: 40rem) { .ledger > div { grid-template-columns: 1fr; } }
+
+/* A lead paragraph and what follows it. */
+.split .lede + p { margin-top: 1rem; }
