@@ -26,10 +26,13 @@ html { -webkit-text-size-adjust: 100%; scroll-padding-top: 6rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.55 var(--body); }
 a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+/* The ring takes the color of the words around a control, not the control's own: a filled button's would vanish. */
+:root { --ring: var(--ink); }
+.band.ink, .band.accent { --ring: var(--paper); }
+:focus-visible { outline: 2px solid var(--ring); outline-offset: 5px; }
 ::selection { background: var(--accent); color: var(--paper); }
 /* Above the sticky header (z-index 20), or a focused skip link would sit under it. */
-.skip { position: absolute; left: -999px; top: .75rem; z-index: 30; background: var(--ink); color: var(--paper); padding: .5rem .75rem; }
+.skip { position: absolute; left: -999px; top: .75rem; background: var(--ink); color: var(--paper); padding: .5rem .75rem; z-index: 30; }
 .skip:focus { left: var(--margin); }
 
 /* Header: compact uppercase wordmark opposite plain navigation, one rule beneath. */
